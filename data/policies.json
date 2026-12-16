@@ -1,0 +1,4 @@
+{"general liability": {"limit": 1000000, "endorsements": ["additional insured"]},
+ "auto liability": {"limit": 1000000, "endorsements": ["additional insured", "primary and non-contributory"]},
+ "workers comp": {"limit": 1000000, "endorsements": ["additional insured", "primary and non-contributory"]},
+ "umbrella": {"limit": 5000000, "endorsements": ["additional insured", "primary and non-contributory"]}}
